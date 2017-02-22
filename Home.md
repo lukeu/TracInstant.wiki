@@ -21,5 +21,5 @@ Data is cached locally so that subsequent runs launch quickly, and to avoid over
 
 ## Developers
 
-Information about hacking on the code, building and running the bleeding edge can be found on this project's [home page] (https://github.com/lukeu/TracInstant)
+Information about building and running from source, hacking & contributing can be found on this project's [home page] (https://github.com/lukeu/TracInstant)
 
