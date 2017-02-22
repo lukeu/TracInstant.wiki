@@ -7,7 +7,7 @@ Download the [Latest release](https://github.com/lukeu/TracInstant/releases/late
 To run:
  - **On Windows**: Optionally create a shortcut (drag it onto your start menu). Or just double-click the file.
  - **On Linux**: execute via java, using:
-```
+```sh
 javaw -jar TracInstant.exe &
 ```
 
