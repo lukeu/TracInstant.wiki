@@ -10,6 +10,7 @@ To run:
 ```sh
 javaw -jar TracInstant.exe &
 ```
+Requires Java JRE 8 or greater to be installed on your system.
 
 ## Usage
 
